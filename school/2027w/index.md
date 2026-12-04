@@ -73,9 +73,9 @@ title: SIGPL 겨울학교 2027
     <li>객실 요금 (1박 기준, 전 객실 1실 2인)
       <table border="1" bordercolor="#a0a0a0" cellspacing="0">
       <tbody><tr><th>객실</th><th>요금</th><th>잔여 객실 (12월 4일 기준)</th></tr>
-      <tr align="center"><td>스탠다드</td><td>66,000원</td><td>25실</td></tr>
-      <tr align="center"><td>트윈</td><td>77,000원</td><td>5실</td></tr>
-      <tr align="center"><td>스위트</td><td>99,000원</td><td>5실</td></tr>
+      <tr align="center"><td>스탠다드</td><td>66,000원</td><td>13실</td></tr>
+      <tr align="center"><td>트윈</td><td>77,000원</td><td>4실</td></tr>
+      <tr align="center"><td>스위트</td><td>99,000원</td><td>4실</td></tr>
       </tbody></table>
     </li>
     <li>객실 수가 한정되어 있어 조기 마감될 수 있습니다.</li>
