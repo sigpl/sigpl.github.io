@@ -18,7 +18,7 @@ title: SIGPL 겨울학교 2027
 </li><li>
     주최: 한국정보과학회 프로그래밍언어연구회
 </li><li>
-    후원: <a href="https://furiosa.ai/" target="_blank">FuriosaAI</a>
+    후원: <a href="https://furiosa.ai/" target="_blank">FuriosaAI</a>, <a href="https://rebellions.ai/" target="_blank">Rebellions</a>
 </li>
 </ul>
 </th></tr></tbody></table>
@@ -72,9 +72,9 @@ title: SIGPL 겨울학교 2027
     <li>신청 방법: <a href="https://docs.google.com/forms/d/e/1FAIpQLSd_-2cz3EYSkwCgMK65bbP5F5jt9U7CcMcZJiu0OYwVaXRUgQ/viewform" target="_blank"><font color="red">국제관 숙박 신청 구글폼</font></a>을 통해 2027년 1월 15일(금)까지 신청해 주세요. 문의는 조직위원장 <a href="mailto:minseok_jeon@dgist.ac.kr">전민석 교수</a>에게 이메일로 부탁드립니다.</li>
     <li>객실 요금 (1박 기준, 전 객실 1실 2인)
       <table border="1" bordercolor="#a0a0a0" cellspacing="0">
-      <tbody><tr><th>객실</th><th>요금</th><th>잔여 객실 (12월 4일 기준)</th></tr>
-      <tr align="center"><td>스탠다드</td><td>66,000원</td><td>13실</td></tr>
-      <tr align="center"><td>트윈</td><td>77,000원</td><td>4실</td></tr>
+      <tbody><tr><th>객실</th><th>요금</th><th>잔여 객실 (12월 8일 기준)</th></tr>
+      <tr align="center"><td>스탠다드</td><td>66,000원</td><td>12실</td></tr>
+      <tr align="center"><td>트윈</td><td>77,000원</td><td><font color="red">마감</font></td></tr>
       <tr align="center"><td>스위트</td><td>99,000원</td><td>4실</td></tr>
       </tbody></table>
     </li>
@@ -112,6 +112,12 @@ FuriosaAI는 대한민국을 대표하는 인공지능 반도체 기업입니다
 LG, 삼성SDS, 업스테이지 등 국내외 기업의 AI 서비스에 RNGD가 도입되고 있습니다.
 2026년에는 약 6억 2천만 달러 규모의 시리즈 D 투자를 유치하였고, Broadcom과 함께 3세대 AI 가속기를 개발하며
 글로벌 AI 반도체 시장에서 혁신을 주도하는 기업으로 자리매김하고 있습니다.
+    </td>
+  </tr>
+  <tr>
+    <td bgcolor="white"><a href="https://rebellions.ai/" target="_blank"><img src="sponsor/rebellions.png" width="200"></a></td>
+    <td bgcolor="white" style="width:800">
+리벨리온은 AI가속기, 컴파일러, vLLM 기반의 오픈소스 SW를 개발하는 스타트업입니다. 2025년 10월 기준으로MIT, Harvard, Stanford등 총 75명 이상의 박사들과 구글, 엔비디아, 메타 등 총 50명 이상의 해외 빅테크 출신들로 구성된 250명 규모의 개발자들로 구성되어 있습니다. 주력제품인 R100은 블랙웰 수준의 추론성능을 보다 뛰어난 전력 효율로 구현하였으며, 현재 일론 머스크의 xAI, 미국 투자은행 JP Morgan 등과 상용화를 진행하고 있습니다. 또한 Red Hat의 유일한 스타트업 공식 파트너로서, 오픈소스 SW를 통해 사우디의 소버린AI 데이터센터를 구축하고 있습니다.
     </td>
   </tr>
 </tbody>
