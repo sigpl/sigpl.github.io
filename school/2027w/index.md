@@ -72,10 +72,10 @@ title: SIGPL 겨울학교 2027
     <li>신청 방법: <a href="https://docs.google.com/forms/d/e/1FAIpQLSd_-2cz3EYSkwCgMK65bbP5F5jt9U7CcMcZJiu0OYwVaXRUgQ/viewform" target="_blank"><font color="red">국제관 숙박 신청 구글폼</font></a>을 통해 2027년 1월 15일(금)까지 신청해 주세요. 문의는 조직위원장 <a href="mailto:minseok_jeon@dgist.ac.kr">전민석 교수</a>에게 이메일로 부탁드립니다.</li>
     <li>객실 요금 (1박 기준, 전 객실 1실 2인)
       <table border="1" bordercolor="#a0a0a0" cellspacing="0">
-      <tbody><tr><th>객실</th><th>요금</th><th>잔여 객실 (12월 8일 기준)</th></tr>
+      <tbody><tr><th>객실</th><th>요금</th><th>잔여 객실 (12월 10일 기준)</th></tr>
       <tr align="center"><td>스탠다드</td><td>66,000원</td><td>7실</td></tr>
       <tr align="center"><td>트윈</td><td>77,000원</td><td><font color="red">마감</font></td></tr>
-      <tr align="center"><td>스위트</td><td>99,000원</td><td>4실</td></tr>
+      <tr align="center"><td>스위트</td><td>99,000원</td><td>2실</td></tr>
       </tbody></table>
     </li>
     <li>객실 수가 한정되어 있어 조기 마감될 수 있습니다.</li>
