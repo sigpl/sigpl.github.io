@@ -53,8 +53,28 @@ title: SIGPL 겨울학교 2027
 <h2>등록</h2>
 
 <ul>
-  <li>TBA</li>
-  <li>참가확인서가 필요한 분들은 행사 후 한국정보과학회에 이메일로 요청해주십시오.</li>
+  <li><b>사전등록 마감: 2027년 1월 11일 (월요일)</b></li>
+  <li> 등록 방법: <a href="https://www.kiise.or.kr/conference/conf/203/" target="_blank"><font color="red">등록 페이지</font></a>를 통해 신청 가능합니다.
+  사전 등록 기간 이후에도 등록 페이지를 통해 현장 등록으로 신청하실 수 있습니다.
+  결제는 카드결제 또는 계좌이체(우리은행 1005-802-125718, 예금주: (사)한국정보과학회)로 가능하며, 사전등록은 기간 내에 등록 및 결제(입금)를 완료한 경우에 한합니다.
+  <table border="1" bordercolor="#a0a0a0" cellspacing="0">
+  <tbody><tr><th>&nbsp;</th><th>학생</th><th>일반</th></tr>
+  <tr align="center"><th>사전 등록 (~2027.01.11) </th><td>200,000원</td><td>300,000원</td></tr>
+  <tr align="center"><th>현장 등록 </th><td>250,000원</td><td>350,000원</td></tr>
+  <tr align="center"><th>특별 할인 </th><td>10,000원</td><td>10,000원</td></tr>
+  <tr align="center"><th>명예 회원 </th><td>-</td><td>무료</td></tr>
+  </tbody></table>
+  </li>
+  <li>
+    특별 할인
+    <ul>
+        <li>
+        올해에도 "특별 할인"을 통해 연구비가 부족한 경우에 지원하고자 합니다.
+        지원을 위해서는 지도교수 추천서가 필요합니다. 지원 방법은 추후 안내드리겠습니다.
+        </li>
+    </ul>
+  </li>
+  <li>참가확인서가 필요한 분들은 행사 후 한국정보과학회(담당: <a href="mailto:dareum89@kiise.or.kr">오다름 과장</a>)에 성함, 소속, 행사명을 기재하여 이메일로 요청해주십시오.</li>
 </ul>
 
 <h2>오시는 길</h2>
