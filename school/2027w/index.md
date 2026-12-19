@@ -69,9 +69,17 @@ title: SIGPL 겨울학교 2027
     특별 할인
     <ul>
         <li>
-        올해에도 "특별 할인"을 통해 연구비가 부족한 경우에 지원하고자 합니다.
-        지원 방법은 추후 안내드리겠습니다.
+        올해에도 "특별 할인"을 통해 연구비가 부족한 학생 참가자를 지원하고자 합니다.
+        더 다양한 학생들에게 기회를 드리고자, 한 연구실(지도교수)당 최대 5명까지 지원할 수 있습니다.
         </li>
+        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdLOhVUOug9uAWcEOqPY231ga7X6GJT6RCqQ95n8_uSre6k9A/viewform" target="_blank"><font color="red">특별 할인 지원 구글폼</font></a>을 통해 지원해 주시면, 승인 시 결제 안내 메일을 보내드립니다.</li>
+        <li><a href="https://www.kiise.or.kr/conference/conf/203/" target="_blank">등록 페이지</a>에서 동일하게 정보를 작성하고 아래의 사항을 적용하여 등록합니다.
+            <ul>
+                <li>참가신청 결제 - 결제방법: 계좌이체 선택</li>
+                <li>입금 메모에 "특별할인" 기재</li>
+            </ul>
+        </li>
+        <li>지원 마감: 2027년 1월 8일(금)</li>
     </ul>
   </li>
   <li>참가확인서가 필요한 분들은 행사 후 한국정보과학회(담당: <a href="mailto:dareum89@kiise.or.kr">오다름 과장</a>)에 성함, 소속, 행사명을 기재하여 이메일로 요청해주십시오.</li>
