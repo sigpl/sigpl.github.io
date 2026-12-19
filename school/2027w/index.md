@@ -89,7 +89,7 @@ title: SIGPL 겨울학교 2027
     <a href="https://www.dgist.ac.kr/kor/sub05_03_06.do" target="_blank">DGIST 국제관</a> (교내 게스트하우스)
     <ul>
     <li>국제관은 겨울학교 조직위원회를 통한 <b>단체 예약</b>으로만 이용하실 수 있습니다. 참가자 개인이 국제관에 메일이나 전화로 직접 예약할 수 없으니 유의해 주세요.</li>
-    <li>신청 방법: <a href="https://docs.google.com/forms/d/e/1FAIpQLSd_-2cz3EYSkwCgMK65bbP5F5jt9U7CcMcZJiu0OYwVaXRUgQ/viewform" target="_blank"><font color="red">국제관 숙박 신청 구글폼</font></a>을 통해 2027년 1월 15일(금)까지 신청해 주세요. 문의는 조직위원장 <a href="mailto:minseok_jeon@dgist.ac.kr">전민석 교수</a>에게 이메일로 부탁드립니다.</li>
+    <li><b><font color="red">국제관 객실이 모두 마감되었습니다.</font></b> 근처 숙소를 개별적으로 예약해 주시기 바랍니다. 문의는 조직위원장 <a href="mailto:minseok_jeon@dgist.ac.kr">전민석 교수</a>에게 이메일로 부탁드립니다.</li>
     <li>객실 요금 (1박 기준, 전 객실 1실 2인)
       <table border="1" bordercolor="#a0a0a0" cellspacing="0">
       <tbody><tr><th>객실</th><th>요금</th><th>잔여 객실 (12월 19일 기준)</th></tr>
@@ -98,9 +98,8 @@ title: SIGPL 겨울학교 2027
       <tr align="center"><td>스위트</td><td>99,000원</td><td><font color="red">마감</font></td></tr>
       </tbody></table>
     </li>
-    <li>객실 수가 한정되어 있어 조기 마감될 수 있습니다.</li>
     <li>결제: 체크인 시 현장에서 개별 결제합니다.</li>
-    <li>예약 변경 및 취소는 2027년 1월 17일(일)까지 조직위원장 <a href="mailto:minseok_jeon@dgist.ac.kr">전민석 교수</a>에게 이메일로 요청해 주세요. 국제관 규정상 숙박일 3일 전 이후에는 변경 및 취소가 불가할 수 있습니다.</li>
+    <li>이미 예약하신 분들의 예약 변경 및 취소는 2027년 1월 17일(일)까지 조직위원장 <a href="mailto:minseok_jeon@dgist.ac.kr">전민석 교수</a>에게 이메일로 요청해 주세요. 국제관 규정상 숙박일 3일 전 이후에는 변경 및 취소가 불가할 수 있습니다.</li>
     </ul>
   </li>
   <li>
