@@ -86,10 +86,8 @@ title: SIGPL 겨울학교 2027
 </ul>
 
 <h2>오시는 길</h2>
-<ul>
-  <li> 행사 장소: <a href="https://www.dgist.ac.kr/" target="_blank">DGIST (대구경북과학기술원)</a> E7 L29 대강당</li>
-  <li> 주소: 대구광역시 달성군 현풍읍 테크노중앙대로 333</li>
-</ul>
+
+<p>DGIST (대구경북과학기술원) <a href="https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%EA%B2%BD%EB%B6%81%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%9B%90/place/32972471?c=16.36,0,0,0,dh&placePath=%2Fhome%3Fbk_query%3D%EB%8C%80%EA%B5%AC%EA%B2%BD%EB%B6%81%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%9B%90%26entry%3Dbmp%26from%3Dmap%26fromPanelNum%3D2%26timestamp%3D202612211436%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EB%8C%80%EA%B5%AC%EA%B2%BD%EB%B6%81%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%9B%90" target="_blank">E7 L29 대강당</a></p>
 
 <h2>숙박안내</h2>
 <ul>
