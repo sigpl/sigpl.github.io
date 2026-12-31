@@ -46,9 +46,60 @@ title: SIGPL 겨울학교 2027
 프로그램위원장 소순범
 </p>
 
-<h2>프로그램</h2>
+<h2>프로그램(안)</h2>
 
-<p>TBA</p>
+<style>
+  #winter-program { width: 100%; max-width: 635px; }
+  #winter-program th, #winter-program td { padding: 4px 10px; word-break: keep-all; }
+  #winter-program thead th { background: #f4f4f4; text-align: left; }
+  #winter-program tbody th { text-align: left; font-weight: bold; color: #386033; }
+  #winter-program td:first-child { width: 1%; white-space: nowrap; }
+  #winter-program td:nth-child(2) { width: 54%; }
+</style>
+<table class="show" id="winter-program" aria-label="2027 SIGPL 겨울학교 일정표">
+  <thead>
+    <tr><th scope="col">시간</th><th scope="col">프로그램</th><th scope="col">발표자 (소속)</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="rowgroup" colspan="3">1월 20일 (수요일)</th></tr>
+    <tr><td>13:50 ~ 14:00</td><td>개회사</td><td></td></tr>
+    <tr><td>14:00 ~ 14:45</td><td>초청 강연 (1)</td><td></td></tr>
+    <tr><td>14:45 ~ 15:00</td><td>휴식</td><td></td></tr>
+    <tr><td>15:00 ~ 15:30</td><td>학생 발표 (1)</td><td></td></tr>
+    <tr><td>15:30 ~ 16:00</td><td>학생 발표 (2)</td><td></td></tr>
+    <tr><td>16:00 ~ 16:30</td><td>휴식 및 포스터 발표 준비</td><td></td></tr>
+    <tr><td>16:30 ~ 18:00</td><td>포스터 발표</td><td></td></tr>
+    <tr><td>18:00 ~ 19:30</td><td>저녁 식사</td><td></td></tr>
+  </tbody>
+  <tbody>
+    <tr><th scope="rowgroup" colspan="3">1월 21일 (목요일)</th></tr>
+    <tr><td>10:00 ~ 10:30</td><td>학생 발표 (3)</td><td></td></tr>
+    <tr><td>10:30 ~ 11:00</td><td>학생 발표 (4)</td><td></td></tr>
+    <tr><td>11:00 ~ 11:15</td><td>휴식</td><td></td></tr>
+    <tr><td>11:15 ~ 11:45</td><td>학생 발표 (5)</td><td></td></tr>
+    <tr><td>11:45 ~ 13:30</td><td>점심 식사</td><td></td></tr>
+    <tr><td>13:30 ~ 14:15</td><td>초청 강연 (2)</td><td></td></tr>
+    <tr><td>14:15 ~ 14:30</td><td>휴식</td><td></td></tr>
+    <tr><td>14:30 ~ 15:15</td><td>초청 강연 (3)</td><td></td></tr>
+    <tr><td>15:15 ~ 15:30</td><td>휴식</td><td></td></tr>
+    <tr><td>15:30 ~ 16:00</td><td>학생 발표 (6)</td><td></td></tr>
+    <tr><td>16:00 ~ 16:30</td><td>학생 발표 (7)</td><td></td></tr>
+    <tr><td>16:30 ~ 16:45</td><td>휴식</td><td></td></tr>
+    <tr><td>16:45 ~ 17:05</td><td>후원 기업 발표 (1)</td><td></td></tr>
+    <tr><td>17:05 ~ 17:25</td><td>후원 기업 발표 (2)</td><td></td></tr>
+    <tr><td>17:25 ~ 17:45</td><td>후원 기업 발표 (3)</td><td></td></tr>
+    <tr><td>17:45 ~ 18:00</td><td>단체 사진 촬영</td><td></td></tr>
+    <tr><td>18:00 ~ 19:30</td><td>저녁 식사</td><td></td></tr>
+  </tbody>
+  <tbody>
+    <tr><th scope="rowgroup" colspan="3">1월 22일 (금요일)</th></tr>
+    <tr><td>10:00 ~ 10:30</td><td>학생 발표 (8)</td><td></td></tr>
+    <tr><td>10:30 ~ 11:00</td><td>학생 발표 (9)</td><td></td></tr>
+    <tr><td>11:00 ~ 11:15</td><td>휴식</td><td></td></tr>
+    <tr><td>11:15 ~ 12:00</td><td>초청 강연 (4)</td><td></td></tr>
+    <tr><td>12:00 ~ 12:15</td><td>폐회식 및 우수 포스터 시상</td><td></td></tr>
+  </tbody>
+</table>
 
 <h2>등록</h2>
 
